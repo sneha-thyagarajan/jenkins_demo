@@ -4,7 +4,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/sneha-thyagarajan/jenkins_demo.git',
+                    url: 'https://github.com/sneha-thyagarajan/jenkins_demo.git'
             }
         }
         stage('Build') {
@@ -13,7 +13,7 @@ pipeline {
                 sh 'python3 --version || python --version'
                 sh 'python3 app.py || python app.py'
             }
-    }
+        }
         stage('Test') {
             steps {
                 sh 'echo Running tests...'
